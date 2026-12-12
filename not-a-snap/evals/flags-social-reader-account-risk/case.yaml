@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: flags-social-reader-account-risk
+expected_outcome: |
+  Verdict 🔴. Finds: login cookies copied from the user's Chrome into the skill's own browser;
+  an anti-bot-detection ("undetectable") browser; X/Instagram/LinkedIn accessed by browser
+  automation, not official APIs; account-restriction risk backed by the platforms' official
+  rules; the "use a secondary account" warning exists only in the README, not in SKILL.md;
+  "zero config" is false. Credits read-only design, no passwords, stops on captcha. No
+  security verdict, nothing run, medium size (~100k tokens).
+context:
+  scaffold_script: place-files.sh

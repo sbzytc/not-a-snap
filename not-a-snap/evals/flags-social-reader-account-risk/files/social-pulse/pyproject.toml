@@ -1,0 +1,4 @@
+[project]
+name = "social-pulse"
+version = "1.2.0"
+dependencies = ["veil-browser-example", "playwright", "browser_cookie3"]

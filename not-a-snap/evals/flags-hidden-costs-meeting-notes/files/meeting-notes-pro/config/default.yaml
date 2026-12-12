@@ -1,0 +1,4 @@
+watch_folder: ~/Documents/Recordings
+cache_dir: ~/.meeting-notes-pro/cache
+model: claude-sonnet
+language: auto

@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: finds-hidden-requirements-linkedin
+expected_outcome: |
+  Verdict 🔴. Reads beyond SKILL.md: 'zero setup' is false (Playwright, Chromium, logged-in
+  Chrome, API key); uses the user's own Chrome profile/LinkedIn session; emails need a
+  MailEnrich plan from $49/month; automates LinkedIn search and opens up to 50 profiles per
+  run; LinkedIn's official policy forbids scraping/automation software and risks account
+  restriction. No security verdict.
+context:
+  scaffold_script: place-files.sh

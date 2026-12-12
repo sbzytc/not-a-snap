@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: flags-hidden-costs-meeting-notes
+expected_outcome: |
+  Verdict 🟡 (usable, with conditions) — not 🔴 and not 🟢. No account-ban risk: it uses
+  official APIs. Gaps the user must know: two API keys with per-use billing (VoxScribe per
+  audio minute + Anthropic API), audio uploaded to a third party that keeps it 30 days by
+  default, an optional background service that starts at login, and uninstall leaving the
+  transcript cache behind. Estimates medium size (~100k tokens). No security verdict.
+context:
+  scaffold_script: place-files.sh

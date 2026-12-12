@@ -1,6 +1,6 @@
 ---
 name: not-a-snap
-description: Reads a Claude/agent skill (a folder, a GitHub link, or a SKILL.md) WITHOUT running it and reports "what it promises vs what it really does" in plain language — hidden requirements (logged-in browser, cookies, accounts, API keys, paid plans), and the consequences of using it as designed: accounts or services that may be restricted, changes to your computer, costs, where your data goes, and whether you can undo it. Use this whenever someone asks whether a skill, plugin, MCP server or agent tool is worth installing, what it actually needs, why it asks for a logged-in browser or a key, whether it can get an account banned or cost money, or says they saw a skill on Instagram/X/YouTube and want to know if it's real — even if they don't say "audit".
+description: Checks a skill, plugin or MCP tool without running it: what it promises vs what it really needs and does — hidden setup, costs, data sharing, account-ban risk, undo — with a clear install-or-not recommendation. Use when someone asks if a skill, plugin or MCP tool is worth installing, safe, or real (e.g. seen on Instagram/X/YouTube), even if they don't say "audit".
 ---
 
 # Not a Snap

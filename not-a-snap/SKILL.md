@@ -1,6 +1,6 @@
 ---
 name: not-a-snap
-description: Checks a skill, plugin or MCP tool without running it: what it promises vs what it really needs and does — hidden setup, costs, data sharing, account-ban risk, undo — with a clear install-or-not recommendation. Use when someone asks if a skill, plugin or MCP tool is worth installing, safe, or real (e.g. seen on Instagram/X/YouTube), even if they don't say "audit".
+description: Checks a skill, plugin or MCP tool without running it — what it promises vs what it really needs and does — hidden setup, costs, data sharing, account-ban risk, undo — with a clear install-or-not recommendation. Use when someone asks if a skill, plugin or MCP tool is worth installing, safe, or real (e.g. seen on Instagram/X/YouTube), even if they don't say "audit".
 ---
 
 # Not a Snap
